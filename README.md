@@ -25,8 +25,8 @@
 ## Cài đặt
 
 ```bash
-git clone https://github.com/<username>/<ten-repo>.git
-cd <ten-repo>
+git clone https://github.com/NguyenThanhPhuoc07/Batery_report.git
+cd Batery_report
 pip install -r requirements.txt
 ```
 
