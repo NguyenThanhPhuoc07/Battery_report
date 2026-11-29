@@ -1,0 +1,48 @@
+# ===== Kết quả build PyInstaller =====
+build/
+dist/
+*.exe
+*.pkg
+*.pyz
+*.toc
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Môi trường ảo =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== File bí mật / cấu hình cá nhân =====
+.env
+.env.*
+*.key
+*.pem
+battery_tray_config.json
+
+# ===== File tạm, log =====
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+
+# ===== IDE / Hệ điều hành =====
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== Claude Code (cài đặt cục bộ) =====
+.claude/settings.local.json
