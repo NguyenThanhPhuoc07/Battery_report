@@ -25,8 +25,8 @@
 ## Cài đặt
 
 ```bash
-git clone https://github.com/NguyenThanhPhuoc07/Batery_report.git
-cd Batery_report
+git clone https://github.com/NguyenThanhPhuoc07/Battery_report.git
+cd Battery_report
 pip install -r requirements.txt
 ```
 
